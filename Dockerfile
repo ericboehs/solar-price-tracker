@@ -10,7 +10,7 @@
 # Make sure RUBY_VERSION matches the Ruby version in .ruby-version
 # The base image is pinned by digest (reproducible, tamper-evident); Dependabot bumps it.
 ARG RUBY_VERSION=4.0.9
-FROM docker.io/library/ruby:4.0.9-slim@sha256:d8cb2c0714bdaba0f318af897a01d2dbde3cfa8e62d47e99cea55feb13c0e90d AS base
+FROM docker.io/library/ruby:4.1.0-slim@sha256:3f3a5326879d9881702b780805a42d9b2865ba103564f66a60c7eb8adcfeac6a AS base
 
 # Rails app lives here
 WORKDIR /rails
